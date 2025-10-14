@@ -5,5 +5,4 @@ Adversi security is a smallset of cybersecurity professionals, using threat inte
 
 # What do we offer?
 
-- MSSP Services
 - [Threat Intelligence tool coming soon...]
